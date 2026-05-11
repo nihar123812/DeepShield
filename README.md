@@ -181,5 +181,5 @@ streamlit run audio.py
 
 If you have questions, want to contribute, or need help adapting this model:
 
-- 📧 **Email**: santhoshbeeram19@gmail.com  
+- 📧 **Email**: niharkanchamreddy@gmail.com 
 
